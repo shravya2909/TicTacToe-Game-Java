@@ -1,0 +1,10 @@
+# Build output
+bin/
+out/
+*.class
+
+# Editors and OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
